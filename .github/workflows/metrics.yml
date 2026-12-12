@@ -1,0 +1,35 @@
+name: Update Profile Metrics
+
+on:
+  schedule:
+    # Twice weekly (Mon & Thu 02:17 UTC) — zero paid API keys required
+    - cron: "17 2 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh Scholar, GitHub Stars, and Hugging Face badges in README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_metrics.py
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: update live profile metric badges"
+          git pull --rebase --quiet origin main
+          git push
