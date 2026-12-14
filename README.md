@@ -15,8 +15,8 @@
 </p>
 <p align="center">
   <!-- METRICS:START -->
-  <a href="https://scholar.google.com/citations?user=hW23VKIAAAAJ"><img src="https://img.shields.io/badge/Citations-15.0k%20%C2%B7%20h--index%2048-336791?style=flat-square&logo=googlescholar&logoColor=white&labelColor=24292f" alt="Citations"></a>
-  <a href="https://yuhangzang.github.io/open-source/"><img src="https://img.shields.io/badge/OSS%20Stars-24.2k%2B-336791?style=flat-square&logo=github&logoColor=white&labelColor=24292f" alt="OSS Stars"></a>
+  <a href="https://scholar.google.com/citations?user=hW23VKIAAAAJ"><img src="https://img.shields.io/badge/Citations-15.1k%20%C2%B7%20h--index%2048-336791?style=flat-square&logo=googlescholar&logoColor=white&labelColor=24292f" alt="Citations"></a>
+  <a href="https://yuhangzang.github.io/open-source/"><img src="https://img.shields.io/badge/OSS%20Stars-24.3k%2B-336791?style=flat-square&logo=github&logoColor=white&labelColor=24292f" alt="OSS Stars"></a>
   <a href="https://yuhangzang.github.io/open-source/#models"><img src="https://img.shields.io/badge/HF%20Downloads-8.6M%2B-336791?style=flat-square&logo=huggingface&logoColor=white&labelColor=24292f" alt="HF Downloads"></a>
   <!-- METRICS:END -->
 </p>
